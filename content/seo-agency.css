@@ -1,0 +1,35 @@
+/* The split hero and the two by two proof chips, which only the agency
+   pages use. Loaded after globals.css so it wins on the cascade. */
+
+/* ---- hero back to a split, for the agency pages ----
+   The centred stage above is the right composition when the hero's job is to
+   introduce a person. Here its job is to take an enquiry, so the form returns
+   to the fold and the left column goes back to reading left to right. The
+   growth curve and the cutout are part of the centred composition and are
+   hidden rather than squeezed; the portrait still carries the person block. */
+.hero .inr.split{display:grid !important;}
+.hero .lt{text-align:left !important;max-width:none !important;
+  margin:0 !important;align-self:center;}
+.hero .eyebrow{margin-bottom:clamp(10px,1.4vh,16px);}
+.hero .lede{max-width:46ch;margin-left:0 !important;margin-right:0 !important;
+  margin-top:clamp(14px,1.8vh,20px);}
+.hero .figwrap{display:none;}
+.hero section.pma{padding-top:clamp(26px,3.4vw,46px) !important;}
+.hero .rt{align-self:center;}
+/* the proof points sit under the headline, not across the page, so they stay
+   inside the left column's measure */
+.hero .pts{align-self:start;}
+@media (max-width:980px){
+  .hero .lt{text-align:center !important;}
+  .hero .lede{max-width:62ch;margin-left:auto !important;margin-right:auto !important;}
+}
+
+.hero .pts{display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+  gap:10px !important;}
+.hero .pts > *{min-width:0;}
+@media (max-width:980px){
+  .hero .pts{grid-template-columns:repeat(2,minmax(0,1fr)) !important;}
+}
+@media (max-width:460px){
+  .hero .pts{grid-template-columns:1fr !important;}
+}

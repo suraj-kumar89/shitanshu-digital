@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://shitanshu.digital/#website",
+      "url": "https://shitanshu.digital/",
+      "name": "Shitanshu Kumar",
+      "publisher": {
+        "@id": "https://shitanshu.digital/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://shitanshu.digital/#profile",
+      "url": "https://shitanshu.digital/",
+      "name": "Shitanshu Kumar | Performance Marketing Expert, India",
+      "isPartOf": {
+        "@id": "https://shitanshu.digital/#website"
+      },
+      "mainEntity": {
+        "@id": "https://shitanshu.digital/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://shitanshu.digital/#person",
+      "name": "Shitanshu Kumar",
+      "url": "https://shitanshu.digital/",
+      "jobTitle": "Performance Marketing Expert",
+      "description": "Performance marketing expert based in Noida, India, working with D2C and lead generation businesses on Google Ads, Meta Ads and LinkedIn Ads, judged on margin rather than platform metrics.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Noida",
+        "addressRegion": "Uttar Pradesh",
+        "addressCountry": "IN"
+      },
+      "knowsAbout": [
+        "Performance marketing",
+        "Google Ads",
+        "Meta Ads",
+        "LinkedIn Ads",
+        "Paid acquisition",
+        "Conversion rate optimisation",
+        "Marketing measurement",
+        "Marketing attribution",
+        "Break-even ROAS",
+        "Marginal ROAS",
+        "Customer acquisition cost",
+        "Contribution margin"
+      ],
+      "worksFor": {
+        "@id": "https://bluvodigital.com/#organization"
+      },
+      "founder": {
+        "@id": "https://bluvodigital.com/#organization"
+      },
+      "alumniOf": [
+        {
+          "@type": "Organization",
+          "name": "Neil Patel Digital"
+        },
+        {
+          "@type": "Organization",
+          "name": "Outplay"
+        }
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/shitanshu-kumar1",
+        "https://bluvodigital.com/"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://bluvodigital.com/#organization",
+      "name": "Bluvo Digital",
+      "legalName": "Bluvo Digital Private Limited",
+      "url": "https://bluvodigital.com/",
+      "founder": {
+        "@id": "https://shitanshu.digital/#person"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "seo-expert": {
+    "title": "SEO Expert in India | Shitanshu Kumar",
+    "description": "An SEO expert for businesses that need organic search to produce enquiries, not impressions. Technical SEO, search strategy, authority and AI search.",
+    "ogTitle": "SEO Expert in India | Shitanshu Kumar",
+    "ogDescription": "An SEO expert for businesses that need organic search to produce enquiries, not impressions. Technical SEO, search strategy, authority and AI search.",
+    "path": "/seo-expert/",
+    "css": null
+  },
+  "seo-agency": {
+    "title": "SEO Agency in India | Shitanshu Kumar",
+    "description": "An SEO agency for businesses that need organic search to produce enquiries, not impressions. Technical SEO, search strategy, authority and AI search.",
+    "ogTitle": "SEO Agency in India | Shitanshu Kumar",
+    "ogDescription": "An SEO agency for businesses that need organic search to produce enquiries, not impressions. Technical SEO, search strategy, authority and AI search.",
+    "path": "/seo-agency/",
+    "css": "seo-agency.css"
+  }
+}

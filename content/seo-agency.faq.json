@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does an SEO agency actually do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most of it is not writing content. It is deciding which searches are worth owning and which are traffic with nobody behind them, making the site cheap enough to crawl that the good pages get seen, removing the pages that compete with each other, and then earning the references that make a page rank. An SEO agency whose plan is a content calendar is doing the part that matters least."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are you a freelancer, a consultant or an agency?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An agency, and a small one on purpose. There are more than ten of us across technical SEO, content, outreach and measurement. What is different is that the strategy and the decisions about what gets built stay with the senior you meet, rather than being handed to an account manager once you have signed. That is the opposite of how most agencies this size are run, and it is the reason the site is in one name."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long before we see anything?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Technical fixes can move things inside a month, because you are removing a brake rather than building something new. Pages built for searches you do not currently rank for take three to six months. Anything that depends on other sites referencing you takes longer again. If someone tells you ninety days for all three, they are describing a sales cycle rather than a search one."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Our traffic is growing but enquiries are flat. Why?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Almost always because the traffic is informational. Pages that answer a question bring people who wanted the question answered, and then they leave. It looks like progress in analytics and produces nothing in the CRM. The fix is not more traffic, it is working out which searches a buyer actually makes before they buy, and whether you have anything that answers those."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "We already have an SEO agency. What would you do in the first 30 days that they are not?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Read the log files, check which of your pages are competing with each other for the same search, and check whether what they report as a ranking actually gets a click. Those three turn up something in most accounts. If they do not, your agency is doing a decent job and we will say so."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will this help us show up in ChatGPT and AI answers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Partly, and it is worth being precise about how. AI assistants mostly repeat what already exists on sites they trust, so being cited is less about your own pages and more about whether the sources those systems read mention you at all. That is closer to digital PR than to traditional SEO. The technical and content work still matters, because a page they cannot read is a page they cannot quote."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "We rank well but clicks are falling. What changed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The result page did. AI overviews, people also ask and the rest now sit above the first organic result on a large share of searches, so a position that used to produce clicks produces fewer. This is why rankings on their own are a poor thing to be judged on, and why the reporting here starts with clicks and enquiries."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do we need to publish more content?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually less, and better. Most sites we look at have pages that bring nobody, compete with each other, and cost crawl budget that the pages that do earn clicks could be using. Publishing four posts a week into that makes the problem bigger. The first move on most sites is merging and removing, not adding."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who actually does the work day to day?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Shitanshu reads the site, sets the strategy and decides what gets built. The technical work, the writing and the outreach run through the team against that direction. You will not find that a junior quietly took over the thinking three months in, which is the common failure and the reason most of these engagements go quiet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will you do the technical fixes or just tell us what to fix?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Either. If you have developers, the fixes come as specific tickets with the reason attached, and we check them after they ship. If you do not, our team ships them. What will not happen is a 300 item audit handed over as a PDF, which is the usual way this work quietly dies."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "We already have an in-house team. Where does an SEO agency fit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually on the decisions rather than the doing. In-house teams are generally good at shipping and short on the time to work out what should be shipped, and they are too close to the site to see what an outsider sees in the first week. The engagement is worth more as direction and review than as extra hands."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do you need from us, and when does the first change go live?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Search Console, analytics, whatever you use for the CMS, and a sensible person to approve things. The first fixes usually go live inside two weeks, because the first ones are almost always technical and do not need anybody to write anything."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are your charges?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends which of the four stages you need and how big the site is, and we would rather quote after seeing it than invent a number now. What we can tell you is the shape: a monthly fee, no commission on anything, and a minimum of six months, because anything shorter cannot be judged fairly on either side."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the fee rise as the site grows?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It is tied to the work, not to your traffic or your revenue. If a quarter needs less from us than the last one did, we will say so rather than find things to fill it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if it does not work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Then you will hear it from us first, with what we got wrong. Search is slower to judge than paid, so we agree at the start what the six month check looks like and what would count as it not working. If we reach that point and it has not, we would rather end it than keep invoicing against hope."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens to the work if we stop?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Everything stays with you. The site is yours, the pages are yours, the documentation of what changed and why is yours, and there is nothing in your stack that only we can access. Nobody should be able to hold your own search presence hostage."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you work with businesses outside India?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Much of the work is for businesses selling into the United States, the United Kingdom and the Gulf. Search does not care where the person reading the site sits, and nor do we."
+      }
+    }
+  ]
+}
